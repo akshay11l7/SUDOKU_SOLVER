@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Sudoku Solver</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div class="container">
+  <h1>Sudoku Solver</h1>
+  <p>Upload a Sudoku image. The solution will be computed automatically.</p>
+
+  <div class="upload">
+    <label for="file">Click to upload image</label>
+    <input type="file" id="file" accept="image/*">
+    <div class="preview">
+      <img id="previewImg">
+    </div>
+  </div>
+
+  <button onclick="solve()">Solve Sudoku</button>
+
+  <div id="result"></div>
+
+  <div class="footer">
+    Computer Vision · Constraint Solving · Python Backend
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
